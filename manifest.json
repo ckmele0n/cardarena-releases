@@ -1,7 +1,7 @@
 {
   "game": "CardArena",
-  "latest": "0.3.0",
-  "notes": "Added: online Rooms - browse public rooms, create public or private rooms with a password or PIN; team chat (T), all chat (Y), quick radio (Z) and map pings (G); minimap radar, colour-blind team colours, and a map vote or rematch after every match; spawn protection for 2.5 s after every spawn, in all modes | Fixed: bots no longer jump constantly and only hop over real ledges; a bot added in the lobby is now visible to everyone right away | Changed: Dune Run rebuilt with a real dust2-style layout (long, short, mid, tunnels)",
+  "latest": "0.3.1",
+  "notes": "Added: Metro Royale is online - log in; stash, Metro Cash, Fame and talents live on the server; online raids run on the official server; loot, extraction and kills are checked there; server-side speed and teleport protection in Metro raids; Black Market - buy weapons, armor, consumables and ammo; sell treasures; raid results screen with loot gained and gear lost; talent tree with Fame levels (replaces perks); weapon HUD with gun slots, rounds and fire mode; ammo by caliber; 1/2/3 and wheel; hold Alt to look around freely; new treasures, consumables, helmets Lv.1-6, armor attachments, weapon quality tiers; Metro enemy types and bosses, underground passages on 3 maps; detailed new gun models and loot containers | Fixed: crate and extraction labels keep a readable size up close; Metro guns held backwards, spawns stuck in walls, weapon HUD over the HP panel | Changed: online Rooms use dedicated official servers, no player has to host; inventory rework - item tiles, backpack limited by weight only, no valuables in loadouts; realistic ballistics, damage and movement in Metro; Play vs Bots offers only arcade modes; Metro has its own menu",
   "full": {
     "version": "0.1.0",
     "name": "CardArena-0.1.0-win64.zip",
@@ -304,6 +304,39 @@
         ],
         "changed": [
           "Dune Run rebuilt with a real dust2-style layout (long, short, mid, tunnels)"
+        ]
+      },
+      "requires_full": "0.1.0"
+    },
+    {
+      "version": "0.3.1",
+      "name": "patch-0.1.0-0.3.1.pck",
+      "url": "https://github.com/ckmele0n/cardarena-releases/releases/download/v0.3.1/patch-0.1.0-0.3.1.pck",
+      "sha256": "439be23f3c08aeb4ff0d3df100a10ea1046e17604ea7e03df5b99b64cab8488c",
+      "size": 76199896,
+      "notes": {
+        "added": [
+          "Metro Royale is online - log in; stash, Metro Cash, Fame and talents live on the server",
+          "online raids run on the official server; loot, extraction and kills are checked there",
+          "server-side speed and teleport protection in Metro raids",
+          "Black Market - buy weapons, armor, consumables and ammo; sell treasures",
+          "raid results screen with loot gained and gear lost",
+          "talent tree with Fame levels (replaces perks)",
+          "weapon HUD with gun slots, rounds and fire mode; ammo by caliber; 1/2/3 and wheel",
+          "hold Alt to look around freely",
+          "new treasures, consumables, helmets Lv.1-6, armor attachments, weapon quality tiers",
+          "Metro enemy types and bosses, underground passages on 3 maps",
+          "detailed new gun models and loot containers"
+        ],
+        "fixed": [
+          "crate and extraction labels keep a readable size up close",
+          "Metro guns held backwards, spawns stuck in walls, weapon HUD over the HP panel"
+        ],
+        "changed": [
+          "online Rooms use dedicated official servers, no player has to host",
+          "inventory rework - item tiles, backpack limited by weight only, no valuables in loadouts",
+          "realistic ballistics, damage and movement in Metro",
+          "Play vs Bots offers only arcade modes; Metro has its own menu"
         ]
       },
       "requires_full": "0.1.0"
