@@ -1,7 +1,7 @@
 {
   "game": "CardArena",
-  "latest": "0.3.1",
-  "notes": "Added: Metro Royale is online - log in; stash, Metro Cash, Fame and talents live on the server; online raids run on the official server; loot, extraction and kills are checked there; server-side speed and teleport protection in Metro raids; Black Market - buy weapons, armor, consumables and ammo; sell treasures; raid results screen with loot gained and gear lost; talent tree with Fame levels (replaces perks); weapon HUD with gun slots, rounds and fire mode; ammo by caliber; 1/2/3 and wheel; hold Alt to look around freely; new treasures, consumables, helmets Lv.1-6, armor attachments, weapon quality tiers; Metro enemy types and bosses, underground passages on 3 maps; detailed new gun models and loot containers | Fixed: crate and extraction labels keep a readable size up close; Metro guns held backwards, spawns stuck in walls, weapon HUD over the HP panel | Changed: online Rooms use dedicated official servers, no player has to host; inventory rework - item tiles, backpack limited by weight only, no valuables in loadouts; realistic ballistics, damage and movement in Metro; Play vs Bots offers only arcade modes; Metro has its own menu",
+  "latest": "0.3.2",
+  "notes": "Added: Metro parties - invite friends by account name and raid together as one squad (up to 4); Metro matchmaking - up to 4 squads of real players in the same raid, no bots in your squad; every squad gets its own spawn and its own 2 exits; you only see your squad's exits | Fixed: you can no longer vault or climb through building walls | Changed: Squad mode is now 4 players; Duo is 2, Solo is 1; no friendly fire inside a party; team chat, minimap and spectating are per squad",
   "full": {
     "version": "0.1.0",
     "name": "CardArena-0.1.0-win64.zip",
@@ -337,6 +337,28 @@
           "inventory rework - item tiles, backpack limited by weight only, no valuables in loadouts",
           "realistic ballistics, damage and movement in Metro",
           "Play vs Bots offers only arcade modes; Metro has its own menu"
+        ]
+      },
+      "requires_full": "0.1.0"
+    },
+    {
+      "version": "0.3.2",
+      "name": "patch-0.1.0-0.3.2.pck",
+      "url": "https://github.com/ckmele0n/cardarena-releases/releases/download/v0.3.2/patch-0.1.0-0.3.2.pck",
+      "sha256": "928ad91cbb2ac8d782bac8d4f3bb9abd725291feda6204d2c73cd7759d02af8a",
+      "size": 9882080,
+      "notes": {
+        "added": [
+          "Metro parties - invite friends by account name and raid together as one squad (up to 4)",
+          "Metro matchmaking - up to 4 squads of real players in the same raid, no bots in your squad",
+          "every squad gets its own spawn and its own 2 exits; you only see your squad's exits"
+        ],
+        "fixed": [
+          "you can no longer vault or climb through building walls"
+        ],
+        "changed": [
+          "Squad mode is now 4 players; Duo is 2, Solo is 1",
+          "no friendly fire inside a party; team chat, minimap and spectating are per squad"
         ]
       },
       "requires_full": "0.1.0"
