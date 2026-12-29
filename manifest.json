@@ -1,7 +1,7 @@
 {
   "game": "CardArena",
-  "latest": "0.3.2",
-  "notes": "Added: Metro parties - invite friends by account name and raid together as one squad (up to 4); Metro matchmaking - up to 4 squads of real players in the same raid, no bots in your squad; every squad gets its own spawn and its own 2 exits; you only see your squad's exits | Fixed: you can no longer vault or climb through building walls | Changed: Squad mode is now 4 players; Duo is 2, Solo is 1; no friendly fire inside a party; team chat, minimap and spectating are per squad",
+  "latest": "0.3.3",
+  "notes": "Added: 7-8 squad spawn sites and 8 marked exits per map (hatch, lift, helipad, boat, rail tunnel) | Fixed: after dying or extracting you can start a new raid at once, no more \"already in a raid\"; START RAID joins a raid that was already found for you instead of failing | Changed: all five Metro maps are much bigger (about 320 x 280 m) with 8-9 new zones each, roads with cover and enterable buildings; about 1.6x more loot containers, enemies spread over the whole map, bosses stay in the core",
   "full": {
     "version": "0.1.0",
     "name": "CardArena-0.1.0-win64.zip",
@@ -359,6 +359,27 @@
         "changed": [
           "Squad mode is now 4 players; Duo is 2, Solo is 1",
           "no friendly fire inside a party; team chat, minimap and spectating are per squad"
+        ]
+      },
+      "requires_full": "0.1.0"
+    },
+    {
+      "version": "0.3.3",
+      "name": "patch-0.1.0-0.3.3.pck",
+      "url": "https://github.com/ckmele0n/cardarena-releases/releases/download/v0.3.3/patch-0.1.0-0.3.3.pck",
+      "sha256": "042bb1473045ad242419ee308e509fd38c6c51d54d37e92ae63679f5248095ab",
+      "size": 70911932,
+      "notes": {
+        "added": [
+          "7-8 squad spawn sites and 8 marked exits per map (hatch, lift, helipad, boat, rail tunnel)"
+        ],
+        "fixed": [
+          "after dying or extracting you can start a new raid at once, no more \"already in a raid\"",
+          "START RAID joins a raid that was already found for you instead of failing"
+        ],
+        "changed": [
+          "all five Metro maps are much bigger (about 320 x 280 m) with 8-9 new zones each, roads with cover and enterable buildings",
+          "about 1.6x more loot containers, enemies spread over the whole map, bosses stay in the core"
         ]
       },
       "requires_full": "0.1.0"
